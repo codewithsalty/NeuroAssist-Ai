@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/readme/hero.svg" width="100%" alt="NeuroAssist AI: brain tumor detection and glioma stage prediction"/></p>
+<p align="center"><a href="https://neuroassistai.vercel.app"><img src="assets/readme/hero.svg" width="100%" alt="NeuroAssist AI: brain tumor detection and glioma stage prediction"/></a></p>
 
 <p align="center">
   <a href="https://neuroassistai.vercel.app"><img src="assets/readme/b-demo.svg" width="23%" alt="Web app"/></a>
@@ -6,14 +6,14 @@
   <a href="https://neuroassist-api.onrender.com/docs"><img src="assets/readme/b-api.svg" width="23%" alt="API docs"/></a>
 </p>
 
-<p align="center"><img src="assets/readme/stats.svg" width="100%" alt="4 tumor classes, 4 glioma stages, 9 input features, 3 interfaces"/></p>
+<p align="center"><a href="https://neuroassistai.vercel.app"><img src="assets/readme/stats.svg" width="100%" alt="4 tumor classes, 4 glioma stages, 9 input features, 3 interfaces"/></a></p>
 
 > [!WARNING]
 > This is a research and learning project. It is not a medical device and must not be used to diagnose anyone.
 
 <br/>
 
-<h3><img src="assets/readme/s-overview.svg" width="100%" alt="Overview"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-overview.svg" width="100%" alt="Overview"/></a></h3>
 
 NeuroAssist AI pairs two PyTorch models. A CNN reads an MRI scan and sorts it into glioma, meningioma, pituitary or no tumor. If the result is glioma, a small ANN predicts the stage from gender, age and seven gene mutations. You can use it through a Next.js app, a FastAPI service or a Streamlit demo.
 
@@ -25,13 +25,13 @@ NeuroAssist AI pairs two PyTorch models. A CNN reads an MRI scan and sorts it in
 
 <br/>
 
-<h3><img src="assets/readme/s-flow.svg" width="100%" alt="Pipeline"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-flow.svg" width="100%" alt="Pipeline"/></a></h3>
 
-<p align="center"><img src="assets/readme/flow.svg" width="100%" alt="MRI scan to CNN to tumor type, and mutations to ANN to glioma stage"/></p>
+<p align="center"><a href="#readme"><img src="assets/readme/flow.svg" width="100%" alt="MRI scan to CNN to tumor type, and mutations to ANN to glioma stage"/></a></p>
 
 <br/>
 
-<h3><img src="assets/readme/s-models.svg" width="100%" alt="Models"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-models.svg" width="100%" alt="Models"/></a></h3>
 
 | | Tumor CNN | Glioma ANN |
 |---|---|---|
@@ -44,13 +44,13 @@ The MRI data comes from the Kaggle Brain Tumor Dataset.
 
 <br/>
 
-<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></a></h3>
 
-<p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python, PyTorch, FastAPI, Streamlit, Next.js 15, React 19, TypeScript, Tailwind"/></p>
+<p align="center"><a href="#readme"><img src="assets/readme/stack.svg" width="100%" alt="Python, PyTorch, FastAPI, Streamlit, Next.js 15, React 19, TypeScript, Tailwind"/></a></p>
 
 <br/>
 
-<h3><img src="assets/readme/s-start.svg" width="100%" alt="Quick start"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-start.svg" width="100%" alt="Quick start"/></a></h3>
 
 **Streamlit demo.** It downloads the weights on first run.
 
@@ -78,7 +78,7 @@ npm run dev
 
 <br/>
 
-<h3><img src="assets/readme/s-api.svg" width="100%" alt="API"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-api.svg" width="100%" alt="API"/></a></h3>
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -100,7 +100,7 @@ curl -X POST https://neuroassist-api.onrender.com/predict-glioma-stage \
 
 <br/>
 
-<h3><img src="assets/readme/s-gallery.svg" width="100%" alt="Gallery"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-gallery.svg" width="100%" alt="Gallery"/></a></h3>
 
 <details>
 <summary><b>All screens</b></summary>
@@ -147,7 +147,7 @@ curl -X POST https://neuroassist-api.onrender.com/predict-glioma-stage \
 
 <br/>
 
-<p align="center"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></p>
+<p align="center"><a href="https://github.com/codewithsalty"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></a></p>
 
 <p align="center">
   <a href="https://github.com/codewithsalty">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> &nbsp;·&nbsp; <a href="https://salman-khan.dev">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:codewithsalty@gmail.com">Email</a>
